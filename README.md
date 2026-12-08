@@ -82,4 +82,4 @@ python dataloader.py   # optional: refresh snp500.csv
 jupyter notebook main.ipynb
 ```
 
-The CSV inputs are already included, so the notebook runs without re-downloading data. Running the full grid trains 324 models.
+The CSV inputs are already included, so the notebook runs without re-downloading data. Running the full grid trains 432 models.
